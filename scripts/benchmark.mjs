@@ -1,17 +1,15 @@
-import { chromium, firefox } from "@playwright/test";
-import { cpus, platform, release, totalmem } from "node:os";
-import { mkdir, writeFile } from "node:fs/promises";
-import { performance } from "node:perf_hooks";
 import { spawn } from "node:child_process";
+import { mkdir, writeFile } from "node:fs/promises";
+import { cpus, platform, release, totalmem } from "node:os";
+import { performance } from "node:perf_hooks";
+import { chromium, firefox } from "@playwright/test";
 
 const sizes = [100 * 1024, 1024 * 1024, 10 * 1024 * 1024, 100 * 1024 * 1024];
 const shapes = ["broad", "deep", "string"];
 const output = [];
-const server = spawn(
-  "pnpm",
-  ["dev", "--port", "5173", "--strictPort"],
-  { stdio: "ignore" },
-);
+const server = spawn("pnpm", ["dev", "--port", "5173", "--strictPort"], {
+  stdio: "ignore",
+});
 for (let attempt = 0; attempt < 100; attempt++) {
   try {
     if ((await fetch("http://127.0.0.1:5173/")).ok) break;

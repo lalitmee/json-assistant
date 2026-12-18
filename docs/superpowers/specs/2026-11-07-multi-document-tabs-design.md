@@ -1,32 +1,35 @@
 # Multi-Document Tabs Design Specification
 
 ## Overview & Intent
+
 Add multi-document tab support to the JSON Assistant workspace so users can open, inspect, edit, and compare multiple JSON payloads within a single browser session.
 The architecture retains strict zero-recovery, in-memory privacy (no payload persistence to localStorage or remote servers), isolated undo/redo history and diagnostic analysis per document, and an accessible, keyboard-navigable tab bar.
 
 ## Architecture & Data Flow
 
 ### 1. State Model (`src/lib/tabs.ts`)
+
 A dedicated pure state module manages tab collection and workspace transitions:
 
 ```ts
 export type TabState = {
-  id: string;                 // Unique monotonic ID (e.g. "tab-1")
-  name: string;               // Display name (e.g. "users.json" or "document-1.json")
-  document: DocumentState;    // Holds source, revision, selection, past, future, exportedSource, analysis
+  id: string; // Unique monotonic ID (e.g. "tab-1")
+  name: string; // Display name (e.g. "users.json" or "document-1.json")
+  document: DocumentState; // Holds source, revision, selection, past, future, exportedSource, analysis
   processingOperation?: ProcessRequest["operation"];
-  cancelledRevision: number;  // -1 by default
+  cancelledRevision: number; // -1 by default
 };
 
 export type WorkspaceState = {
   tabs: TabState[];
   activeTabId: string;
-  nextTabNumber: number;      // Sequence number for default naming ("document-N.json")
-  nextId: number;             // Monotonic counter for unique IDs
+  nextTabNumber: number; // Sequence number for default naming ("document-N.json")
+  nextId: number; // Monotonic counter for unique IDs
 };
 ```
 
 #### Core Transitions
+
 - `createWorkspace(initialSource = "{}")`: Initializes with a single tab (`id: "tab-1"`, `name: "document-1.json"`).
 - `getActiveTab(workspace)`: Returns the currently active `TabState`.
 - `isUntouchedDefaultTab(tab)`: Checks if `tab.document.revision === 0 && tab.document.source === "{}" && !isDirty(tab.document)`.
@@ -46,11 +49,13 @@ export type WorkspaceState = {
 ### 2. UI & Interaction Design (`src/lib/TabBar.svelte` & `src/App.svelte`)
 
 #### Layout & Hierarchy
+
 - The global header (`<header class="workspace-header">`) contains the brand identity, active tab status badge (`Valid JSON · N bytes`), and global actions (**Open JSON**, **Paste**, **Copy**, **Download**, **Clear**, **Settings**).
 - A dedicated `<TabBar>` component sits directly underneath `<header class="workspace-header">` and above `<EditorPanes>`.
 - `<EditorPanes>` remains a single mounted instance in the DOM, bound to the active tab's `document` and operation state for optimal performance and memory efficiency.
 
 #### Tab Bar Behavior
+
 - **Accessibility:**
   - Container uses `role="tablist"` with `aria-label="JSON Documents"`.
   - Tabs use `role="tab"`, with `aria-selected="true|false"` and `tabindex={isActive ? 0 : -1}`.
@@ -65,15 +70,18 @@ export type WorkspaceState = {
 - **Add Tab Button (`+`):** Positioned at the end of the tab list to append a new blank document.
 
 #### Global Actions
+
 - **Open JSON:** File input updated with `multiple` attribute. Allows opening one or multiple `.json` files simultaneously.
 - **Paste:** Pastes text into the active tab if untouched default; otherwise creates a new tab with the pasted payload.
 - **Copy / Download / Clear:** Operate strictly on the active tab.
 
 ### 3. Worker Operations & Safety
+
 - **Operation Routing:** Requests to the worker include `(tabId, revision)`. Results resolve directly into the originating tab regardless of whether the user switched tabs during processing.
 - **Unload Guard:** The `beforeunload` event handler listens whenever `isWorkspaceDirty(workspace)` is true.
 
 ## Testing Strategy
+
 - **Unit Tests (`src/lib/tabs.test.ts`)**:
   - Pure state lifecycle: creation, tab addition, switching, closing, closing last tab fallback.
   - Smart open/paste replacement vs. append logic.

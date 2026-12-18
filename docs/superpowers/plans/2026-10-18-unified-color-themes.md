@@ -34,10 +34,12 @@
 ### Task 1: Unify and migrate stored preferences
 
 **Files:**
+
 - Modify: `src/lib/preferences.ts`
 - Test: `src/lib/preferences.test.ts`
 
 **Interfaces:**
+
 - Produces `ColorTheme = "cobalt2" | "tokyo-night" | "catppuccin" | "rose-pine" | "solarized" | "vscode-dark-plus" | "github"`.
 - Produces `Preferences = { appearance: "system" | "dark" | "light"; theme: ColorTheme; font: "system" | "jetbrains" | "fantasque"; view?: View }`.
 - Keeps `loadPreferences(storage: Pick<Storage, "getItem">): Preferences`, `savePreferences(storage: Pick<Storage, "setItem">, preferences: Preferences): void`, and `resolveView(preferences: Preferences, width: number): View`.
@@ -78,11 +80,13 @@
 ### Task 2: Map official palettes to shared app/editor tokens
 
 **Files:**
+
 - Create: `docs/research/2026-10-18-theme-palette-sources.md`
 - Modify: `src/app.css`
 - Test: `src/workspace.test.ts`
 
 **Interfaces:**
+
 - Consumes `ColorTheme` IDs from Task 1 and the existing `data-appearance` mode on `.app-shell`.
 - Produces CSS selectors using `data-theme` on `.app-shell` and `.panes`; both selectors map the same family/mode to app and editor variables.
 
@@ -121,11 +125,13 @@
 ### Task 3: Connect one theme selector to app and editors
 
 **Files:**
+
 - Modify: `src/App.svelte`
 - Modify: `src/lib/EditorPanes.svelte`
 - Test: `src/workspace.test.ts`
 
 **Interfaces:**
+
 - Consumes `Preferences.theme: ColorTheme` from Task 1 and the shared `data-theme` CSS rules from Task 2.
 - Produces one `Color theme` dropdown with seven options; `EditorPanes` receives `theme: Preferences["theme"]` and renders `data-theme={theme}`.
 
@@ -160,10 +166,12 @@
 ### Task 4: Remove the workspace header top gap
 
 **Files:**
+
 - Modify: `src/app.css`
 - Test: `src/workspace.test.ts`
 
 **Interfaces:**
+
 - Consumes the existing `.workspace` and `.workspace-header` layout.
 - Produces a workspace header whose border box starts at the viewport's top edge at desktop and mobile sizes, with existing horizontal gutters retained.
 
@@ -197,6 +205,7 @@
 ### Task 5: Final verification and theme inspection
 
 **Files:**
+
 - Verify only; no planned code changes.
 
 - [ ] Run `yarn test`; expected all unit and workspace tests pass.

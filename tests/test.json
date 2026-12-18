@@ -466,9 +466,7 @@
         "country_of_origin_label": "Country of Origin: "
       }
     ],
-    "product_domain": [
-      "nykaa"
-    ],
+    "product_domain": ["nykaa"],
     "tags_assets": {
       "width": {
         "bestseller": 91,
@@ -944,20 +942,14 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": true,
         "option_name": "Game On",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245710958_gameon.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
-        "variant_curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
+        "variant_curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -1305,17 +1297,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Hits Different",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726478_hitsdifferent.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -1663,17 +1651,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Slaycation",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726485_slaycation.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -2021,17 +2005,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Bounce Back",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726492_bounceback.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -2379,20 +2359,14 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": true,
         "option_name": "Red Moment",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726508_redmoment.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
-        "variant_curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
+        "variant_curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -2740,20 +2714,14 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": true,
         "option_name": "Pretty In Pink",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726515_prettyinpink.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
-        "variant_curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
+        "variant_curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -3101,17 +3069,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "It's A Vibe",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726522_it'savibe.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -3459,17 +3423,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Wine Grind",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726539_winegrind.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -3817,17 +3777,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Plum Luck",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726546_plumluck.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -4177,17 +4133,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Brownie Points",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726553_browniepoints.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -4535,17 +4487,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Rumor Has It",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726560_rumorhasit.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -4893,17 +4841,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Vibing Solo",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726577_vibingsolo.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -5251,17 +5195,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Sittin Pretty",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726584_sittinpretty.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -5609,17 +5549,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "PHAT",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726591_phat.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -5967,17 +5903,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "For The Gram",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726607_forthegram.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -6053,12 +5985,7 @@
         "slug": "nykaa-so-creme-creamy-matte-lipstick/p/683166",
         "category_ids": "12,249,1937,587,15,62158,57593,63244,63452,64142,64616,64947,64948,64985,64896,14338,65453,65286,263,69261,58301,69673,69736,64626,70770,58762,73591,73628,73653,73686,73764,13204,74063,74179,54901,75764,75765,71048,76286,78433,75114,78631,75774,70583,71012,79088,70767,78950,80162,80171,80534,80598,80600,59127,81852,24105,32297,56350,82258,79079,82590,83095,83608,84514,79211,85375,85376,85377,85372,85374,85373,86049,86067,86098,86333,55505,82260,84758,84759,56185,87341,87344,87343,87342,87339,87340,87529,87863,88551,87705,89080,89134,89239,88566,90098,90099,90103,90105,90106,90154,89730,88565,89911,90689,90417,90779,91756,91758,91761,91832,91757,91780,91781,91759,91914,91918,93946,21447,94128,94129,94133,94134,94408,89056,89072,95427,91458,89442,91406,95577,78799,54949,22701,57025,95474,95689,93795,95994,95500,96168,96169,96442,96738,96801,97373,97539,97845,98289,98290,98292,98294,98291,98293,98297,98357,98359,99018,99035,98823,100225,100065,100078,100080,100363,100361,100063,100700,100744,100064,100970,101411,102367,102214,101900,102005,101901,102827,96425,101892,103196,103268,102830,103324,103399,103400,103509,103608,102829,103857,103902,104167,104727,104776,104940,105061,106060,106243,106244,106245,106248,106365,106675,106842,106961,107224,107201,108320,61880,109000,109139,109432,108325,108326,108328,109334,109332,109685,109945,109991,110067,109397,109398,110416,110422,110548,110559,110565,110368,109342,109343,110672,110586,110549,110777,110792,110905,110997,111003,111010,111140,108330,110999,108324,108329,104130,112010,112238,112265,103834,112506,68293,113147,113210,113163,113234,113233,113235,67015,114758,114759,5090,115165,116375,116364,116781,116787,117552,117591,117595,117600,117625,117453,118055,118062,117954,117955,118547,110540,118893,2",
         "brand_ids": "1937",
-        "catalog_tag": [
-          "nykaa",
-          "nykaaRetail",
-          "bt_nyk_ob",
-          "quickCommerce"
-        ],
+        "catalog_tag": ["nykaa", "nykaaRetail", "bt_nyk_ob", "quickCommerce"],
         "psku": "NYK_SCCMLT",
         "parent_id": "683166",
         "return_available": true,
@@ -6318,16 +6245,12 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "One Only",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726836_oneonly.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -6403,12 +6326,7 @@
         "slug": "nykaa-so-creme-creamy-matte-lipstick/p/683166",
         "category_ids": "12,249,1937,587,15,62158,57593,63244,63452,64142,64616,64947,64948,64985,64896,14338,65453,65286,263,69261,58301,69673,69736,64626,70770,58762,73591,73628,73653,73686,73764,13204,63864,74063,74179,54901,75695,75764,75765,71048,76286,78433,75114,78631,75774,70583,71012,79088,70767,78950,80162,80171,80534,80598,80600,59127,81852,24105,32297,56350,82258,82507,79079,82590,83095,83608,84514,79211,85375,85376,85377,85372,85374,85373,86049,86067,86098,86333,55505,82260,84758,84759,56185,87341,87344,87343,87342,87339,87340,87529,87863,88551,87705,89080,89144,89239,88566,90098,90099,90103,90105,90106,90154,89730,88565,89911,90689,90417,90779,91756,91758,91761,91832,91757,91780,91781,91759,91914,91918,93946,21447,94128,94129,94133,94134,94408,89056,89072,95427,91458,89442,91406,95577,78799,54949,22701,57025,95474,95689,93795,95994,95500,96168,96169,96442,96738,96801,97373,97539,97845,98289,98290,98292,98294,98291,98293,98297,98357,98359,99018,99035,98823,100225,100065,100078,100080,100363,100361,100063,100700,100744,100064,100970,101411,102367,102214,101900,102005,101901,102827,96425,101892,103196,103268,102830,103324,103399,103400,103509,103608,102829,103857,103902,104167,104727,104776,104940,105061,106060,106243,106244,106245,106248,106365,106675,106842,106961,107224,107201,108320,61880,109000,109139,109432,108325,108326,108328,109334,109332,109685,109945,109991,110067,109397,109398,110403,110416,110422,110504,110548,110559,110565,110368,109342,109343,110672,110586,110549,110777,110792,110905,110997,111003,111010,111140,108330,110999,108324,108329,104130,112010,112238,112265,103834,112506,68293,113147,113210,113163,113234,113233,113235,67015,114758,114759,5090,115165,116375,116364,116781,116787,117591,117595,117600,117625,117453,118055,118062,117954,117955,118547,110540,118893,2",
         "brand_ids": "1937",
-        "catalog_tag": [
-          "nykaa",
-          "nykaaRetail",
-          "quickCommerce",
-          "bt_nyk_ob"
-        ],
+        "catalog_tag": ["nykaa", "nykaaRetail", "quickCommerce", "bt_nyk_ob"],
         "psku": "NYK_SCCMLT",
         "parent_id": "683166",
         "return_available": true,
@@ -6668,16 +6586,12 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Main Character",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726843_maincharacter.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -7126,20 +7040,14 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": true,
         "option_name": "Wakeup Makeup",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245710927_wakeupmakeup.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
-        "variant_curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
+        "variant_curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -7487,17 +7395,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Lowkey Flex",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245726461_lowkeyflex.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -7944,20 +7848,14 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": true,
         "option_name": "Break a Leg",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245710941_breakaleg.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
-        "variant_curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
+        "variant_curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -8404,9 +8302,7 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "secondary_tag": "highly reordered",
         "secondary_tag_v2": "highly reordered",
         "left_tag": "pro",
@@ -8414,12 +8310,8 @@
         "is_bestseller": true,
         "option_name": "You're Latte",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245711016_yourelatte.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
-        "variant_curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
+        "variant_curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -8866,17 +8758,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Traffic Jammin'",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245711047_trafficjammin.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -9323,9 +9211,7 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "secondary_tag": "highly reordered",
         "secondary_tag_v2": "highly reordered",
         "left_tag": "pro",
@@ -9333,12 +9219,8 @@
         "is_bestseller": true,
         "option_name": "Let it Snooze",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245710934_letitsnooze.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
-        "variant_curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
+        "variant_curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -9785,9 +9667,7 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "secondary_tag": "highly reordered",
         "secondary_tag_v2": "highly reordered",
         "left_tag": "pro",
@@ -9795,12 +9675,8 @@
         "is_bestseller": true,
         "option_name": "Deja Nude",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245711009_dejanude.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
-        "variant_curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
+        "variant_curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -10247,17 +10123,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Day Dreaming",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245710965_daydreaming.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -10706,17 +10578,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Walk the Walk",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245711030_walkthewalk.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -11163,17 +11031,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Gossip Dose",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245710972_gossipdose.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -11620,17 +11484,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Pep Talk",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245710989_peptalk.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -12061,17 +11921,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Bon Appetit Baby",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/890424571109201_bonappetitbaby.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -12518,17 +12374,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Dressed to Kill",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245710996_dressedtokill.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -12975,17 +12827,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Like a Boss",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245711078_likeaboss.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -13432,17 +13280,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "On Fire",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245711085_onfire.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -13889,17 +13733,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "Nailed It",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245711023_nailedit.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -14348,17 +14188,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "TGIF",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245711054_tgif.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",
@@ -14789,17 +14625,13 @@
             "country_of_origin_label": "Country of Origin: "
           }
         ],
-        "product_domain": [
-          "nykaa"
-        ],
+        "product_domain": ["nykaa"],
         "left_tag": "pro",
         "object_type": "product",
         "is_bestseller": false,
         "option_name": "It's a Date",
         "shade_background_url": "https://images-static.nykaa.com/media/wysiwyg/uiTools/icons/8904245711061_itsadate.jpg",
-        "curation_tags": [
-          "bestseller"
-        ],
+        "curation_tags": ["bestseller"],
         "content-lang": {
           "name": "en",
           "price_description": "en",

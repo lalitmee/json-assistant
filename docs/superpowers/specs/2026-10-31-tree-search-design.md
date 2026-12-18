@@ -56,7 +56,7 @@ Build operations against the original paths, account for ancestor renames,
 and order descendant edits before ancestor renames so paths remain valid.
 
 Use own-property-safe traversal and updates, including for keys named
-__proto__, constructor, and prototype. Do not mutate the input document.
+**proto**, constructor, and prototype. Do not mutate the input document.
 Show actionable errors and leave the source unchanged on validation failure.
 
 ## Document integration and undo
