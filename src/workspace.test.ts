@@ -1,7 +1,7 @@
-import { describe, expect, it } from "vitest";
-import { render } from "svelte/server";
-import App from "./App.svelte";
 import { readFileSync } from "node:fs";
+import { render } from "svelte/server";
+import { describe, expect, it } from "vitest";
+import App from "./App.svelte";
 
 describe("workspace controls", () => {
   it("keeps document history in the code header without a separate history strip", () => {
@@ -159,11 +159,10 @@ describe("workspace controls", () => {
   });
   it("keeps header vertical padding compact", () => {
     const css = readFileSync(new URL("./app.css", import.meta.url), "utf8");
-    expect(css).toMatch(/\.workspace-header\s*\{[^}]*padding:\s*6px 12px/);
+    expect(css).toMatch(/\.workspace-header\s*\{[^}]*padding:\s*4px 10px/);
     expect(css).toMatch(
-      /\.brand-mark\s*\{[^}]*height:\s*34px[^}]*width:\s*34px/,
+      /\.brand-mark\s*\{[^}]*height:\s*20px[^}]*width:\s*20px/,
     );
-    expect(css).toMatch(/\.identity p\s*\{[^}]*line-height:\s*1\.2/);
   });
   it("places the workspace header flush with the viewport top", () => {
     const css = readFileSync(new URL("./app.css", import.meta.url), "utf8");
@@ -173,7 +172,7 @@ describe("workspace controls", () => {
       /@media \(max-width: 700px\)[\s\S]*?\.workspace\s*\{[^}]*padding:\s*0/,
     );
     expect(css).toMatch(
-      /@media \(max-width: 700px\)[\s\S]*?\.workspace-header\s*\{[^}]*margin:\s*0[^}]*padding:\s*6px 10px/,
+      /@media \(max-width: 700px\)[\s\S]*?\.workspace-header\s*\{[^}]*margin:\s*0[^}]*padding:\s*4px 8px/,
     );
   });
   it("keeps the workspace view label and narrower toggle on one row", () => {
@@ -186,18 +185,18 @@ describe("workspace controls", () => {
       /\.segmented-control \{[\s\S]*?width: min\(100%, 300px\)/,
     );
   });
-  it("keeps dropdown corners moderate while other controls are pill-shaped", () => {
+  it("uses compact rounded-rectangle corners across controls and dropdowns", () => {
     const css = readFileSync(new URL("./app.css", import.meta.url), "utf8");
     expect(css).toMatch(
-      /button:where\(:not\(\.jse-main button\)\)\s*\{[^}]*border-radius: 999px/,
+      /button:where\(:not\(\.jse-main button\)\)\s*\{[^}]*border-radius: 6px/,
     );
     expect(css).toMatch(/\.dropdown-trigger\s*\{[^}]*border-radius: 9px/);
     expect(css).toMatch(/\.dropdown-options\s*\{[^}]*border-radius: 10px/);
     expect(css).toMatch(
       /\.dropdown-options button\s*\{[^}]*border-radius: 9px/,
     );
-    expect(css).toMatch(/\.segmented-control\s*\{[^}]*border-radius: 999px/);
-    expect(css).toMatch(/\.segment-indicator\s*\{[^}]*border-radius: 999px/);
+    expect(css).toMatch(/\.segmented-control\s*\{[^}]*border-radius: 7px/);
+    expect(css).toMatch(/\.segment-indicator\s*\{[^}]*border-radius: 5px/);
   });
   it("passes the selected font to the JSON editor's monospace font variable", () => {
     const css = readFileSync(new URL("./app.css", import.meta.url), "utf8");
@@ -250,13 +249,13 @@ describe("workspace controls", () => {
   it("does not apply app button sizing to embedded editor controls", () => {
     const css = readFileSync(new URL("./app.css", import.meta.url), "utf8");
     expect(css).toMatch(
-      /button:where\(:not\(\.jse-main button\)\) \{[\s\S]*?min-height: 40px/,
+      /button:where\(:not\(\.jse-main button\)\) \{[\s\S]*?min-height: 28px/,
     );
     expect(css).toMatch(
-      /\.icon-button\s*\{[^}]*width:\s*40px[^}]*height:\s*40px/,
+      /\.icon-button\s*\{[^}]*width:\s*28px[^}]*height:\s*28px/,
     );
     expect(css).toMatch(
-      /\.icon-button svg\s*\{[^}]*width:\s*18px[^}]*height:\s*18px/,
+      /\.icon-button svg\s*\{[^}]*width:\s*15px[^}]*height:\s*15px/,
     );
   });
   it("raises hovered tooltips above neighboring pane controls", () => {
@@ -598,7 +597,7 @@ describe("workspace controls", () => {
     expect(body).toMatch(/aria-label="Fullscreen mode"/);
     const css = readFileSync(new URL("./app.css", import.meta.url), "utf8");
     expect(css).toContain('.workspace[data-zen="true"]');
-    expect(css).toMatch(/\.pane-header\s*\{[^}]*min-height:\s*36px/);
-    expect(css).toMatch(/\.selection-actions\s*\{[^}]*min-height:\s*32px/);
+    expect(css).toMatch(/\.pane-header\s*\{[^}]*min-height:\s*30px/);
+    expect(css).toMatch(/\.selection-actions\s*\{[^}]*min-height:\s*26px/);
   });
 });

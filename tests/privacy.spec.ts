@@ -12,7 +12,8 @@ test("synthetic payload stays local and download contains exact source", async (
   });
   await page.goto("/");
   await page.evaluate(() => {
-    const forbidden = ((window as any).__privacy = { storage: 0 });
+    const forbidden = { storage: 0 };
+    (window as any).__privacy = forbidden;
     for (const storage of [window.localStorage, window.sessionStorage]) {
       const setItem = storage.setItem.bind(storage);
       storage.setItem = (...args) => {

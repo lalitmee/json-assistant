@@ -29,7 +29,6 @@
     renameTab,
     selectTab,
     updateTabDocument,
-    type TabState,
     type WorkspaceState,
   } from "./lib/tabs";
   import WelcomeHero from "./lib/WelcomeHero.svelte";
@@ -45,12 +44,13 @@
   } from "./lib/preferences";
 
   let workspace: WorkspaceState = createWorkspace();
+  let dismissedWelcome = false;
   $: activeTab = getActiveTab(workspace);
+  // biome-ignore lint/suspicious/noGlobalAssign: Svelte reactive local binding for active tab document
   $: document = activeTab.document;
   $: hasContent =
     (!isUntouchedDefaultTab(activeTab) || dismissedWelcome) &&
     document.source.trim().length > 0;
-  let dismissedWelcome = false;
   $: showWelcome =
     workspace.tabs.length === 1 &&
     isUntouchedDefaultTab(activeTab) &&
@@ -109,7 +109,6 @@
 
   let panes: InstanceType<typeof EditorPanes>;
   let processor: ReturnType<typeof createProcessor>;
-  let busy = false;
   let processingOperation: ProcessRequest["operation"] | undefined;
   let processId = 0;
   let copied = "";
@@ -177,7 +176,6 @@
       source: targetTab.document.source,
       operation,
     };
-    busy = true;
     processingOperation = operation;
     workspace = updateTabDocument(workspace, targetTab.id, (doc) => ({
       ...doc,
@@ -190,7 +188,6 @@
       return result;
     } finally {
       if (id === processId) {
-        busy = false;
         processingOperation = undefined;
         workspace = updateTabDocument(workspace, targetTab.id, (doc) => ({
           ...doc,
@@ -255,7 +252,6 @@
     loadController = undefined;
     processId++;
     processor.cancel();
-    busy = false;
     processingOperation = undefined;
     workspace = updateTabDocument(workspace, activeTab.id, (doc) => ({
       ...createDocument(source),
@@ -438,30 +434,28 @@
           src={`${import.meta.env.BASE_URL}logo.svg`}
           alt=""
         />
-        <div>
-          <h1>JSON Assistant</h1>
-          <p>Private developer workspace</p>
+        <h1>JSON Assistant</h1>
+        <span class="header-divider" aria-hidden="true">/</span>
+        <div class="document-meta">
+          <div class="document-name" title={activeTab.name}>
+            {activeTab.name}
+            <span>{isDirty(document) ? "● Unsaved" : "· Unchanged"}</span>
+          </div>
+          <span
+            class="status-badge"
+            data-state={document.analysis?.valid
+              ? "valid"
+              : document.analysis
+                ? "invalid"
+                : "pending"}
+            >{document.analysis?.valid
+              ? "Valid JSON"
+              : document.analysis
+                ? "Invalid JSON"
+                : "Checking"} · {document.analysis?.bytes ??
+              new TextEncoder().encode(document.source).length} bytes</span
+          >
         </div>
-      </div>
-      <div class="document-meta">
-        <div class="document-name" title={activeTab.name}>
-          {activeTab.name}
-          <span>{isDirty(document) ? "● Unsaved" : "· Unchanged"}</span>
-        </div>
-        <span
-          class="status-badge"
-          data-state={document.analysis?.valid
-            ? "valid"
-            : document.analysis
-              ? "invalid"
-              : "pending"}
-          >{document.analysis?.valid
-            ? "Valid JSON"
-            : document.analysis
-              ? "Invalid JSON"
-              : "Checking"} · {document.analysis?.bytes ??
-            new TextEncoder().encode(document.source).length} bytes</span
-        >
       </div>
       <div class="header-actions">
         <button class="primary" onclick={() => fileInput.click()}
@@ -616,7 +610,6 @@
               ),
             };
             processor.cancel();
-            busy = false;
             processingOperation = undefined;
             workspace = updateTabDocument(workspace, activeTab.id, (doc) => ({
               ...doc,
@@ -708,10 +701,7 @@
           src={`${import.meta.env.BASE_URL}logo.svg`}
           alt=""
         />
-        <div>
-          <span class="settings-brand-name">JSON Assistant</span>
-          <p>Private developer workspace</p>
-        </div>
+        <span class="settings-brand-name">JSON Assistant</span>
       </div>
     </header>
     <div class="settings-content">

@@ -55,10 +55,10 @@
   let tree: Content = { text: "{}" };
   let treeSource: string | undefined;
   let virtualTree: InstanceType<typeof VirtualTree>;
-  $: virtual = state.analysis?.mode === "inspect" && state.analysis.valid;
-  $: editable = treeEditing && !unavailable && !virtual;
   let sourceVersion = state.source;
   let unavailable = false;
+  $: virtual = state.analysis?.mode === "inspect" && state.analysis.valid;
+  $: editable = treeEditing && !unavailable && !virtual;
   let echoCount = 0;
   let suppressEditorCallback = false;
   let codeEditor: InstanceType<typeof JSONEditor>;
@@ -437,32 +437,34 @@
     <div class="pane-header">
       <h2>Code</h2>
       <div class="pane-actions" data-processing={state.processing}>
-        <Tooltip label="Undo document change (Ctrl/⌘+Z)" align="end"
-          ><button
-            class="icon-button"
-            aria-label="Undo document change"
-            disabled={!state.past.length}
-            onclick={() => onHistory("undo")}
-            ><svg viewBox="0 -960 960 960" aria-hidden="true"
-              ><path
-                d="M280-200v-80h284q63 0 109.5-40T720-420q0-60-46.5-100T564-560H312l104 104-56 56-200-200 200-200 56 56-104 104h252q97 0 166.5 63T800-420q0 94-69.5 157T564-200H280Z"
-              /></svg
-            ></button
-          ></Tooltip
-        >
-        <Tooltip label="Redo document change (Ctrl/⌘+Shift+Z)" align="end"
-          ><button
-            class="icon-button"
-            aria-label="Redo document change"
-            disabled={!state.future.length}
-            onclick={() => onHistory("redo")}
-            ><svg viewBox="0 -960 960 960" aria-hidden="true"
-              ><path
-                d="M396-200q-97 0-166.5-63T160-420q0-94 69.5-157T396-640h252L544-744l56-56 200 200-200 200-56-56 104-104H396q-63 0-109.5 40T240-420q0 60 46.5 100T396-280h284v80H396Z"
-              /></svg
-            ></button
-          ></Tooltip
-        >
+        <div class="button-group">
+          <Tooltip label="Undo document change (Ctrl/⌘+Z)" align="end"
+            ><button
+              class="icon-button"
+              aria-label="Undo document change"
+              disabled={!state.past.length}
+              onclick={() => onHistory("undo")}
+              ><svg viewBox="0 -960 960 960" aria-hidden="true"
+                ><path
+                  d="M280-200v-80h284q63 0 109.5-40T720-420q0-60-46.5-100T564-560H312l104 104-56 56-200-200 200-200 56 56-104 104h252q97 0 166.5 63T800-420q0 94-69.5 157T564-200H280Z"
+                /></svg
+              ></button
+            ></Tooltip
+          >
+          <Tooltip label="Redo document change (Ctrl/⌘+Shift+Z)" align="end"
+            ><button
+              class="icon-button"
+              aria-label="Redo document change"
+              disabled={!state.future.length}
+              onclick={() => onHistory("redo")}
+              ><svg viewBox="0 -960 960 960" aria-hidden="true"
+                ><path
+                  d="M396-200q-97 0-166.5-63T160-420q0-94 69.5-157T396-640h252L544-744l56-56 200 200-200 200-56-56 104-104H396q-63 0-109.5 40T240-420q0 60 46.5 100T396-280h284v80H396Z"
+                /></svg
+              ></button
+            ></Tooltip
+          >
+        </div>
         {#if hasContent}<button
             class="format-action"
             disabled={state.processing || state.analysis?.mode === "inspect"}
@@ -504,31 +506,33 @@
       {#if virtual}<span>Read-only · large document</span>{/if}
       <div class="pane-actions">
         {#if hasContent && !unavailable && !virtual}
-          <Tooltip label="Expand all" align="end"
-            ><button
-              class="icon-button"
-              aria-label="Expand all"
-              disabled={processingOperation !== undefined}
-              onclick={expandAll}
-              ><svg viewBox="0 -960 960 960" aria-hidden="true"
-                ><path
-                  d="M480-80 240-320l57-57 183 183 183-183 57 57L480-80ZM298-584l-58-56 240-240 240 240-58 56-182-182-182 182Z"
-                /></svg
-              ></button
-            ></Tooltip
-          ><Tooltip label="Collapse all" align="end"
-            ><button
-              class="icon-button"
-              aria-label="Collapse all"
-              disabled={processingOperation !== undefined}
-              onclick={collapseAll}
-              ><svg viewBox="0 -960 960 960" aria-hidden="true"
-                ><path
-                  d="m296-80-56-56 240-240 240 240-56 56-184-184L296-80Zm184-504L240-824l56-56 184 184 184-184 56 56-240 240Z"
-                /></svg
-              ></button
-            ></Tooltip
-          >
+          <div class="button-group">
+            <Tooltip label="Expand all" align="end"
+              ><button
+                class="icon-button"
+                aria-label="Expand all"
+                disabled={processingOperation !== undefined}
+                onclick={expandAll}
+                ><svg viewBox="0 -960 960 960" aria-hidden="true"
+                  ><path
+                    d="M480-80 240-320l57-57 183 183 183-183 57 57L480-80ZM298-584l-58-56 240-240 240 240-58 56-182-182-182 182Z"
+                  /></svg
+                ></button
+              ></Tooltip
+            ><Tooltip label="Collapse all" align="end"
+              ><button
+                class="icon-button"
+                aria-label="Collapse all"
+                disabled={processingOperation !== undefined}
+                onclick={collapseAll}
+                ><svg viewBox="0 -960 960 960" aria-hidden="true"
+                  ><path
+                    d="m296-80-56-56 240-240 240 240-56 56-184-184L296-80Zm184-504L240-824l56-56 184 184 184-184 56 56-240 240Z"
+                  /></svg
+                ></button
+              ></Tooltip
+            >
+          </div>
         {/if}
         {#if hasContent && !unavailable && !virtual}<Tooltip
             label="Search fields"
